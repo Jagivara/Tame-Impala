@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musikk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <!--Navigasjons bar her er <nav> den beste taggen-->
+        <nav>
+            <!--Venstre siden av nav baren-->
+            <div class="navLeft">
+                <!--Logoen-->
+                <a href="index.html"><p class="logo">TAME IMPALA</p></a>
+            </div>
+            <!--Høyre siden av nav baren-->
+            <div class="navMiddle">
+                <!--<ul>=unsorted list her går alle linkene-->
+                <ul class="navLinks">
+                    <a href="gallery.html" class="gallery">Galleri</a>
+                    <a href="musikk.html" class="shop">Album</a>
+                    <a href="tour.html" class="shop">Tour Calender</a>
+                </ul>
+            </div>
+
+            <div class="navRight">
+                <ul class="navSocialMedia">
+                    <a href="https://www.instagram.com/tameimpala/?hl=en"><img src="../bilder/Icons/instagram.svg" alt="Instagram"></a>
+                    <a href="https://www.tiktok.com/@tameimpala?lang=en"><img src="../bilder/Icons/tik-tok.svg" alt="Tiktok"></a>
+                    <a href="https://www.youtube.com/channel/UCdI8MAC5HoPJSJ4zrgDDI-Q"><img src="../bilder/Icons/youtube.svg" alt="Youtube"></a>
+                    <a href="https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"><img src="../bilder/Icons/Spotify-Logo.svg" alt="Spotify"></a>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="mp3">
+
+            <div class="mp3Img">
+                <div style="--i: 3"><img src="../bilder/copy/GTA600.webp" alt="GTA6"></div>
+                <div style="--i: 4"><img src="../bilder/copy/TameImpala600.webp" alt="Tame Impala"></div>
+                <div style="--i: 5"><img src="../bilder/copy/SundownSyndrom.webp" alt="Tame Impala"></div>
+                <div style="--i: 2"><img src="../bilder/copy/DeadBeat600.webp" alt="Deadbeat"></div>
+                <div style="--i: 1"><img src="../bilder/copy/TheSlowRush600.webp" alt="The Slow Rush"></div>
+                <div style="--i: 0"><img src="../bilder/copy/Currents600.webp" alt="Currents"></div>
+                <div style="--i: 7"><img src="../bilder/copy/Lonerism600.webp" alt="Lonerism"></div>
+                <div style="--i: 6"><img src="../bilder/copy/InnerSpeaker600.webp" alt="InnerSpeaker"></div>
+            </div>
+
+            <!--Importerer album og design fra spotify-->
+            <div class="mp3Player">
+                <!--Farget bakgrunn på album avspilling-->
+                <iframe class="embed GTA6" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4HCOHRCSQelz2GPX8iTamO?utm_source=generator&theme=0&si=05f2b5539c2642df" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe class="embed Deadbeat" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/5WulAOx9ilWy1h8UGZ1gkI?utm_source=generator&si=599ebbfd896042d6" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe class="embed TheSlowRush" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/31qVWUdRrlb8thMvts0yYL?utm_source=generator&si=d6aec29a7a474580" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe class="embed Currents" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/79dL7FLiJFOO0EoehUHQBv?utm_source=generator&si=c122991c2bf54da6" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe class="embed Lonerism" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/3C2MFZ2iHotUQOSBzdSvM7?utm_source=generator&si=5585f7142c3f463a" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe class="embed InnerSpeaker" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/1DNSmmRLfv97Yjq7MTFWng?utm_source=generator&si=5013d8b8e1c1434e" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe class="embed SundownSyndrom" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/58rVVNfX3nGIMcaC1Zf2qe?utm_source=generator&si=47139206ed154a7f" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe class="embed TameImpala" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/78FAAvXmfdj0VKUuUEYeoV?utm_source=generator&si=a912722677114dbb" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+                <!-- Svart bakgrunn på album avspillingen
+                <iframe class="embed GTA6" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4HCOHRCSQelz2GPX8iTamO?utm_source=generator&theme=0&si=05f2b5539c2642df" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe class="embed Deadbeat" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/5WulAOx9ilWy1h8UGZ1gkI?utm_source=generator&theme=0&si=1d509edf0e8b4e1f" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe class="embed TheSlowRush" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/31qVWUdRrlb8thMvts0yYL?utm_source=generator&theme=0&si=797ff915b16743d4" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe class="embed Currents" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/79dL7FLiJFOO0EoehUHQBv?utm_source=generator&theme=0&si=e745506313274d76" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe class="embed Lonerism" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/3C2MFZ2iHotUQOSBzdSvM7?utm_source=generator&theme=0&si=a2735681dda04771" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe class="embed InnerSpeaker" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/1DNSmmRLfv97Yjq7MTFWng?utm_source=generator&theme=0&si=3c4a2b4cf6d3421a" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe class="embed SundownSyndrom" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/58rVVNfX3nGIMcaC1Zf2qe?utm_source=generator&theme=0&si=2371fa4d4bf443ee" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe class="embed TameImpala" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/78FAAvXmfdj0VKUuUEYeoV?utm_source=generator&theme=0&si=b18d1b1a2b704829" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                -->
+            </div>
+
+            <div class="btnRight">
+                <img class="arrows" onclick="rotateRight()" src="../bilder/Icons/arrow_forward_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="Next">
+            </div>
+            <div class="btnLeft">
+                <img class="arrows" onclick="rotateLeft()" src="../bilder/Icons/arrow_back_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="Back">
+            </div>
+        </div>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
